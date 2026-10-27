@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "default_style": "blue-glass",
+  "styles": [
+    {
+      "id": "blue-glass",
+      "name": "Blue Glass",
+      "version": "0.1.0",
+      "status": "ready",
+      "description": "푸른빛·반투명한 표면·둥근 모서리의 글래스모피즘 스타일",
+      "media": [
+        "blog",
+        "webapp",
+        "carousel"
+      ],
+      "design": "styles/blue-glass/DESIGN.md",
+      "example": "examples/blue-glass",
+      "preview": "previews/blue-glass/first-look.jpg"
+    }
+  ]
+}
